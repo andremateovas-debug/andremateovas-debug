@@ -21,7 +21,7 @@ a necesidades reales de negocio. Me encantan los VPS!
 ### 🥈 Medalla de Plata — SIGNAL
 **Infomatrix Sudamérica 2026 · Realicó, La Pampa, Argentina**
 
-Galardonado con la medalla de plata a nivel internacional en el evento Infomatrix Sudamérica 2026 presentando el proyecto SIGNAL. Este hito establece un precedente histórico al convertirme en el primer alumno en toda la historia del CBTis 256 en obtener una participación y un logro a nivel internacional, representando a México en el extranjero.
+Galardonado con la medalla de plata a nivel internacional en el evento Infomatrix Sudamérica 2026 presentando el proyecto SIGNAL. Este hito establece un precedente histórico al convertirme en el primer alumno en toda la historia del CBTis 256 en obtener una participación y un logro a nivel internacional, representando a Cabo San Lucas, Baja California Sur, México en el extranjero.
 
 `Medalla de Plata` `Infomatrix Sudamérica 2026` `Internacional` `Argentina` `CBTis 256` `Representante de México` `SIGNAL`
 
