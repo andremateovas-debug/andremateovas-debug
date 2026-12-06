@@ -1,15 +1,15 @@
  <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:16324F,100:0F766E&height=240&section=header&text=ANDR%C3%89%20MATEO&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=DESARROLLO%20FULL%20STACK%20%E2%80%A2%20INTELIGENCIA%20ARTIFICIAL%20%E2%80%A2%20BACKEND&descAlignY=58&descSize=14" width="100%" alt="André Mateo"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:16324F,100:0F766E&height=240&section=header&text=ANDR%C3%89%20MATEO&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=DESARROLLO%20FULL%20STACK%20%E2%80%A2%20INTELIGENCIA%20ARTIFICIAL%20%E2%80%A2%20BACKEND&descAlignY=58&descSize=14" width="100%" alt="Andre Mateo"/>
 </p>
 
-<h1 align="center">André Mateo Vásquez Mosqueda</h1>
+<h1 align="center">Andre Mateo Vasquez Mosqueda</h1>
 
 <h3 align="center">
   Desarrollador de Software Full-Stack · Mid-Level
 </h3>
 
 <p align="center">
-  Fundador de AM Devs · Especialista en Python, React, Next.js y Flutter
+  Fundador de AM Devs · Especialista en Python, React, y Flutter
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 ---
 
-<h2 align="center">🏆 MIS PRINCIPALES RECONOCIMIENTOS</h2>
+<h2 align="center"> MIS PRINCIPALES RECONOCIMIENTOS</h2>
 
 <p align="center">
   <a href="https://amdevs.mx/lynxlab">
@@ -43,7 +43,7 @@
 <table align="center">
   <tr>
     <td align="center" width="33%">
-      <h1>🥈</h1>
+      <h1>☆</h1>
       <b>RECONOCIMIENTO INTERNACIONAL</b>
       <br/><br/>
       <b>Medalla de Plata</b>
@@ -55,7 +55,7 @@
       <sub>Argentina · Proyecto SIGNAL</sub>
     </td>
     <td align="center" width="33%">
-      <h1>🥇</h1>
+      <h1>☆</h1>
       <b>CAMPEÓN NACIONAL</b>
       <br/><br/>
       <b>1.er Lugar Nacional</b>
@@ -67,7 +67,7 @@
       <sub>México · Proyecto SIGNAL</sub>
     </td>
     <td align="center" width="33%">
-      <h1>🚀</h1>
+      <h1>☆</h1>
       <b>RECONOCIMIENTO GLOBAL</b>
       <br/><br/>
       <b>Global Nominee</b>
@@ -84,20 +84,16 @@
 <p align="center">
   <b>Otros reconocimientos</b>
   <br/>
-  🥇 Primer Lugar · Modelo de Negocio Sostenible · ITTES
+   Primer Lugar en el 1er Hub · Modelo de Negocio Sostenible · ITTES
 </p>
 
 ---
 
-## 👨‍💻 Sobre mí
+## Quien soy?
 
-Soy desarrollador de software Full-Stack con más de 3 años de experiencia desarrollando soluciones digitales, sistemas empresariales, aplicaciones web y móviles, arquitecturas backend e integraciones de inteligencia artificial.
+Full Stack Developer con más de 3 años de experiencia, un ser autodidacta y con gran pasión por la tecnología y la programación. Me gusta aprender nuevas tecnologías y aplicarlas en proyectos reales.
 
-Soy fundador de **AM Devs**, iniciativa de desarrollo de software desde julio de 2023, donde gestiono y ejecuto proyectos tecnológicos de principio a fin: desde el análisis de necesidades, diseño UI/UX y arquitectura de software hasta el desarrollo, despliegue, mantenimiento y optimización.
-
-Mi experiencia combina el desarrollo de productos digitales con la implementación de soluciones tecnológicas para empresas, incluyendo CRMs personalizados, plataformas de comercio electrónico, sistemas de contabilidad, automatización de procesos e infraestructura autogestionada.
-
-Me interesa especialmente la integración de inteligencia artificial en sistemas reales, el despliegue de modelos locales en VPS y la construcción de arquitecturas eficientes, seguras y escalables.
+Tengo +3 años de experiencia como Desarrollador Full-Stack. Actualmente soy Autonomo y trabajo en varios proyectos como ingeniero de software y lider de proyecto. Vivo en Cabo San Lucas, B.C.S, Mexico. He trabajado en diferentes entornos: desde acelerar el desarrollo de start-ups como siendo autonomo con mi marca amdevs. Me gusta aprender nuevas tecnologías y aplicarlas en proyectos reales.
 
 **Actualmente me enfoco en:**
 
@@ -111,9 +107,9 @@ Me interesa especialmente la integración de inteligencia artificial en sistemas
 
 ---
 
-## 🏅 Premios y reconocimientos
+##  Premios y reconocimientos
 
-### 🥈 Medalla de Plata — 2.º Lugar Internacional
+###  Medalla de Plata — 2.º Lugar Internacional
 
 **Infomatrix Sudamérica 2026 · Argentina · SIGNAL**
 
@@ -121,17 +117,15 @@ Medalla de Plata y segundo lugar en la categoría de Desarrollo de Software en I
 
 La competencia se realizó en Realicó, La Pampa, Argentina, del 8 al 10 de octubre de 2026.
 
-### 🥇 Primer Lugar Nacional — DGETI 2026
+###  Primer Lugar Nacional — DGETI 2026
 
 **XXVIII Concurso Nacional de Prototipos y Emprendimiento · SIGNAL**
 
 Primer Lugar Nacional en la categoría de Desarrollo de Software, representando a Baja California Sur.
 
-El proyecto fue seleccionado para representar a México en la competencia internacional Infomatrix Argentina 2026.
-
 [Ver publicación del reconocimiento](https://www.facebook.com/share/p/1Lu23ArgGW/)
 
-### 🚀 Global Nominee — NASA Space Apps Challenge 2026
+###  Global Nominee — NASA Space Apps Challenge 2026
 
 **Proyecto LYNX Lab**
 
@@ -139,7 +133,7 @@ Reconocimiento como Global Nominee en NASA Space Apps Challenge 2026, una distin
 
 [Conocer LYNX Lab](https://amdevs.mx/lynxlab)
 
-### 🥇 Primer Lugar — ITTES
+###  Primer Lugar — ITTES
 
 **1.er Hub de Fortalecimiento Empresarial y Emprendimiento para el Bienestar Social**
 
@@ -147,9 +141,9 @@ Primer Lugar en la Presentación de Modelo de Negocio Sostenible con SIGNAL, pro
 
 ---
 
-## 🚀 Proyectos destacados
+## Proyectos destacados
 
-### 🤟 SIGNAL — Reconocimiento de Lengua de Señas
+### SIGNAL — Reconocimiento de Lengua de Señas
 
 **Inteligencia Artificial · Visión por Computadora · Python**
 
@@ -162,19 +156,19 @@ Sistema de reconocimiento e interpretación de alfabetos manuales mediante visi�
 - Arquitectura adaptable a distintos dispositivos con cámara.
 
 **Reconocimientos:**
-- 🥇 Primer Lugar Nacional · DGETI 2026.
-- 🥈 Medalla de Plata · Infomatrix Sudamérica 2026.
-- 🥇 Primer Lugar · ITTES.
+-  Primer Lugar Nacional · DGETI 2026.
+-  Medalla de Plata · Infomatrix Sudamérica 2026.
+-  Primer Lugar · ITTES.
 
-### 🚀 LYNX Lab — NASA Space Apps Challenge
+###  LYNX Lab — NASA Space Apps Challenge
 
-**Innovación tecnológica · Desarrollo de Software**
+**Software para monitoreo de salud para astronautas en misiones espaciales**
 
-Proyecto presentado en NASA Space Apps Challenge 2026, reconocido como Global Nominee.
+Proyecto presentado en NASA Space Apps Challenge 2026, reconocido como Global Nominee y unico quipo de media superior en ser ganador local en todo mexico 2026, desarrolle logica y nucleos de prediccion con python...
 
 [Ver proyecto](https://amdevs.mx/lynxlab)
 
-### 🛡️ ProxyGo — Inspector y Firewall DLP
+###  ProxyGo — Inspector y Firewall DLP
 
 **Open Source · Go · Rust · Linux**
 
@@ -189,9 +183,9 @@ Diseño y desarrollo integral de un inspector y firewall de tráfico HTTP/JSON c
 
 [GitHub](https://github.com/andremateovas-debug/Proxygo) · [Página del proyecto](https://amdevs.mx/proxygo)
 
-### 💳 Tikefly — Gestión Financiera y Contabilidad
+### Tikefly — Gestión Financiera y Contabilidad
 
-**PHP · MySQL · Flutter · Dart · OCR · IA**
+**PHP · MySQL · Flutter · Dart · OCR · IA · SUpabase · Vercel**
 
 Plataforma de gestión de gastos y control financiero orientada a digitalizar procesos administrativos.
 
@@ -204,7 +198,7 @@ Plataforma de gestión de gastos y control financiero orientada a digitalizar pr
 
 [Visitar Tikefly](https://tikefly.app)
 
-### 🛍️ Calcechidas — Comercio Electrónico
+###  Calcechidas — Comercio Electrónico
 
 **Shopify · Next.js · Liquid · SEO**
 
@@ -216,11 +210,11 @@ Plataforma de comercio electrónico enfocada en moda y productos de lujo.
 - Rendimiento web y SEO técnico.
 - Integración de herramientas de analítica.
 
-[Ver proyecto](https://amdevs.mx/calcechidas)
+[Ver proyecto](https://calcechidas.shop)
 
-### 🏢 VE Management — Ecosistema Digital Empresarial
+### VE Management — Ecosistema Digital Empresarial
 
-**PHP · MySQL · React · OCR · IA**
+**PHP · MySQL · React · OCR · IA **
 
 Desarrollo e implementación de sistemas digitales para los diferentes negocios de VE Management.
 
@@ -235,7 +229,7 @@ Incluye soluciones para Mesa de Luna, Cocina 26 y Brasa.
 
 [Visitar Mesa de Luna](https://mesadeluna.com)
 
-### 🎓 CRM Estudiantil — Plataforma Educativa con IA
+### CRM Estudiantil — Plataforma Educativa con IA
 
 **Python · FastAPI · MariaDB · LLMs · VPS**
 
@@ -250,24 +244,11 @@ Desarrollo backend de una plataforma educativa con chatbot de inteligencia artif
 
 Proyecto desarrollado para un cliente privado bajo acuerdo de confidencialidad.
 
-### 🔐 Gestory — Gestor de Contraseñas
+### Transigo — Transporte Público Inteligente
 
-**Flutter · Dart · MySQL · Android**
+**Flutter · Dart · GeoJson · PostgreSQL · Mapbox**
 
-Aplicación de gestión de contraseñas desarrollada para Android.
-
-- Administración de credenciales.
-- Almacenamiento local.
-- Funcionalidades de protección de información.
-- Desarrollo de interfaz móvil.
-
-[GitHub](https://github.com/andremateovas-debug/gestor_contrasenas_mysql) · [Página del proyecto](https://amdevs.mx/gestory)
-
-### 🚌 Transigo — Transporte Público Inteligente
-
-**Flutter · Dart · PostgreSQL · Maps API**
-
-Plataforma para la gestión, monitoreo y localización de transporte público en tiempo real.
+Plataforma para la gestión, monitoreo y localización de transporte público en tiempo real sin necesidad de infrestructura costosa.
 
 - Localización de unidades.
 - Información para ciudadanos y conductores.
@@ -279,35 +260,9 @@ Plataforma para la gestión, monitoreo y localización de transporte público en
 
 [Ver proyecto](https://amdevs.mx/transigo)
 
-### 🍸 Good Bartender — Videojuego
-
-**Desarrollo de videojuegos · Unity · C#**
-
-Simulador de bar con narrativa interactiva y mecánicas de preparación de bebidas.
-
-- Diseño de mecánicas de juego.
-- Narrativa e interacción con personajes.
-- Desarrollo multiplataforma.
-
-[itch.io](https://matunjo.itch.io/good-bartender) · [Página del proyecto](https://amdevs.mx/goodbartender)
-
-### 🧟 Realshoot — Videojuego
-
-**Godot Engine · GDScript**
-
-Videojuego de supervivencia ambientado en una instalación flotante dentro de una zona de radiación.
-
-- Mecánicas de supervivencia.
-- Ambientación de ciencia ficción.
-- Desarrollo para Linux y Android.
-
-<sub>Versión Pre-alpha.</sub>
-
-[itch.io](https://matunjo.itch.io/realshoot) · [Página del proyecto](https://amdevs.mx/realshoot)
-
 ---
 
-## 💼 Experiencia profesional
+## Experiencia profesional
 
 ### Fundador y Desarrollador Full-Stack — AM Devs
 
@@ -378,7 +333,7 @@ Desarrollo de plataformas backend, CRMs personalizados y sistemas con inteligenc
 
 ---
 
-## 🧰 Tecnologías y herramientas
+## Tecnologías y herramientas
 
 ### Lenguajes de programación
 
@@ -435,21 +390,16 @@ Desarrollo de plataformas backend, CRMs personalizados y sistemas con inteligenc
 
 ---
 
-## 🎓 Formación académica
+## Formación académica
 
 **Técnico en Programación**
 
-Centro de Bachillerato Tecnológico Industrial y de Servicios No. 256 (CBTis 256).
-
+Centro de Bachillerato Tecnológico Industrial y de Servicios No. 256.
 Cabo San Lucas, Baja California Sur, México.
-
-**2024 – 2027**
-
-Formación técnica en programación, desarrollo de software y tecnologías de la información.
 
 ---
 
-## 📊 Estadísticas de GitHub
+## Estadísticas de GitHub
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=andremateovas-debug&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Estadísticas de GitHub"/>
@@ -461,31 +411,3 @@ Formación técnica en programación, desarrollo de software y tecnologías de l
 </p>
 
 ---
-
-## 📫 Contacto
-
-<p align="center">
-  <a href="https://amdevs.mx/andre">
-    <img src="https://img.shields.io/badge/Portafolio-101827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio"/>
-  </a>
-  <a href="https://amdevs.mx">
-    <img src="https://img.shields.io/badge/AM_Devs-16324F?style=for-the-badge&logo=code&logoColor=white" alt="AM Devs"/>
-  </a>
-  <a href="https://www.linkedin.com/in/andremateovas/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:andremateovas@amdevs.mx">
-    <img src="https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo"/>
-  </a>
-  <a href="https://github.com/andremateovas-debug">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
-<p align="center">
-  <b>Construyendo tecnología. Resolviendo problemas. Desarrollando soluciones.</b>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,50:16324F,100:101827&height=100&section=footer" width="100%" alt="Pie de página"/>
-</p>
